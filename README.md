@@ -25,3 +25,5 @@ My work explores the intersection of Intentional Camera Movement (ICM), long-exp
 #### 🌐 Sanctuary
 - **Main Threshold:** [tidalcharmstudios.com](https://tidalcharmstudios.com/)
 
+© Copyright & Usage
+All photography, custom SVG marks, layout code, and written copy within this repository are the original intellectual property of Megan Simmons // Tidal Charm Studios. Unauthorized scraping, model training, or reproduction is strictly prohibited.
