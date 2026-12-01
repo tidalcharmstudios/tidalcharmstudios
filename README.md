@@ -8,7 +8,7 @@ My work explores the intersection of Intentional Camera Movement (ICM), long-exp
 ---
 
 #### 🧭 Current Focus & Philosophy
-- **Sovereign Web Architecture:** Learning from the ground up to build a multi-route static portfolio and digital storefront (`tidalcharmstudios.com`) using pure **HTML5, CSS3, and Vanilla JavaScript**—zero bloated frameworks, zero cloud lock-in.
+- **Sovereign Web Architecture:** Learning from the ground up to build a multi-route static portfolio and digital storefront (`tidalcharmstudios.com`) using pure **HTML5, CSS3, and Vanilla JavaScript** Zero bloated frameworks, zero cloud lock-in.
 - **Open-Source & Local Tooling:** Scripting custom **PowerShell 7** workflows and local **Python** utilities while running open-source image protection (**Mist V2**) locally on **CUDA**-accelerated hardware to safeguard original creative work.
 - **Purist Craft:** Committed to manual manipulation in the darkroom and the editor. Prioritizing intentional technique, color accuracy, and clean, semantic code.
 
